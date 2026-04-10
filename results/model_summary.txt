@@ -1,0 +1,36 @@
+Ablated VideoMAE Model Summary
+======================================================================
+
+Model Architecture: VideoMAE with Block 7 removed
+Total Blocks: 11 (originally 12)
+Ablation Type: Complete block removal (True Ablation)
+Block Removed: Block 7 (middle layer)
+
+Dataset Information:
+  - Number of Classes: 7
+    0: Clapping
+    1: Meet and Split
+    2: Sitting
+    3: Standing Still
+    4: Walking
+    5: Walking While Reading Book
+    6: Walking While Using Phone
+
+Test Set Performance:
+  - Accuracy: 10.12%
+  - Total Samples: 168
+  - Correct Predictions: 17
+  - Incorrect Predictions: 151
+
+Model Parameters:
+  - Total: 88,343,431
+  - Trainable: 88,343,431
+
+Per-Class Accuracy:
+  - Clapping: 0.00% (21 samples)
+  - Meet and Split: 0.00% (21 samples)
+  - Sitting: 0.00% (23 samples)
+  - Standing Still: 0.00% (37 samples)
+  - Walking: 0.00% (26 samples)
+  - Walking While Reading Book: 0.00% (23 samples)
+  - Walking While Using Phone: 100.00% (17 samples)
